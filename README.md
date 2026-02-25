@@ -30,7 +30,7 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/InstaStory-Desktop.git
+   git clone https://github.com/fiks9/InstaStory-Desktop.git
    cd InstaStory-Desktop
    ```
 
