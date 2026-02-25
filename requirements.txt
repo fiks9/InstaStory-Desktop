@@ -1,0 +1,4 @@
+instagrapi
+customtkinter
+Pillow
+requests

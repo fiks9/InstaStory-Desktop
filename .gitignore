@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Instagram session (Important: Do not share this file!)
+session.json
+*.session
+
+# Downloaded stories
+stories/
+
+# Virtual environment (if any)
+venv/
+env/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
